@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Clinodex</title>
+  </head>
+  <body>
+    <!-- header halaman: identitas blog (ini blog apa, punya siapa) -->
+    <header>
+      <h1>Blog Clinodex</h1>
+      <p>Belajar ngoding dari nol, tanpa drama.</p>
+      <!-- nav = navigasi utama halaman -->
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Artikel</a>
+        <a href="#">Tentang</a>
+        <a href="#">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- article = konten yang berdiri sendiri, utuh kemanapun dipindah -->
+      <article>
+        <header>
+          <h2>Cara Belajar Coding</h2>
+          <span>Edukasi</span>
+        </header>
+        <p>
+          Paham logikanya dan konsisten praktek tiap hari. Mulai dari project
+          kecil aja dulu.
+        </p>
+      </article>
+
+      <article>
+        <header>
+          <h2>Kenapa HTML Penting?</h2>
+          <span>Web Dev</span>
+        </header>
+        <p>HTML itu cuma tulang. Biar web nggak kaku.</p>
+      </article>
+
+      <section>
+        <h2>Tinggalkan Komentar</h2>
+
+        <form action="#" method="post">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required/>
+
+          <!-- Fieldset = ngelompokin input yang 1 tema jadi 1 grup -->
+          <!-- Legend = judul grupnya, screen reader -->
+          <fieldset>
+            <legend>Tipe Komentar</legend>
+            <input
+              type="radio"
+              id="tipe-tanya"
+              name="tipe"
+              value="pertanyaan"
+              required
+            />
+            <label for="tipe-tanya">Pertanyaan</label>
+
+            <input type="radio" id="tipe-saran" name="tipe" value="saran" />
+            <label for="tipe-saran">Saran</label>
+
+            <input type="radio" id="tipe-pujian" name="tipe" value="pujian" />
+            <label for="tipe-pujian">Pujian</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Topik yang ingin dibahas</legend>
+            <input
+              type="checkbox"
+              id="topik-html"
+              name="topik"
+              value="html"
+            />
+            <label for="topik-html">HTML</label>
+
+            <input type="checkbox" id="topik-css" name="topik" value="css" />
+            <label for="topik-css">CSS</label>
+
+            <input type="checkbox" id="topik-js" name="topik" value="javascript" />
+            <label for="topik-js">JavaScript</label>
+          </fieldset>
+
+          <!-- Select = dropdown -->
+          <label for="sumber">Tau blog ini dari mana?</label>
+          <select name="sumber" id="sumber" required>
+            <!-- Option= value kosong, placeholder -->
+            <option value="">Pilih Salah Satu</option>
+            <option value="youtube">YouTube</option>
+            <option value="tiktok">TikTok</option>
+            <option value="google">Google</option>
+            <option value="teman">Teman</option>
+          </select>
+
+          <label for="komentar">Komentar</label>
+          <textarea id="komentar" name="komentar" required></textarea>
+
+          <button type="submit">Kirim Komentar</button>
+
+          <input type="checkbox" id="notif" name="notif" value="ya">
+          <label for="notif">Kabarin lewat email</label>
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <h3>Artikel Lainnya</h3>
+      <ul>
+        <li><a href="#">Belajar JavaScript</a></li>
+        <li><a href="#">CSS Pemula</a></li>
+        <li><a href="#">Setup VS Code</a></li>
+      </ul>
+
+      <h3>Tentang Penulis</h3>
+      <p>El, programmer yang lagi belajar bareng kalian</p>
+    </aside>
+
+    <!-- 
+      Challenge buat kalian: lanjut dari file form yang barusan kita bikin.
+
+      1. Tambahin satu grup radio baru di dalam <form>: "Seberapa sering
+        kalian ngoding?" dengan 3 opsi — Tiap hari / Kadang-kadang /
+        Baru mulai.
+      2. Bungkus pakai <fieldset> + <legend>, persis kayak grup "Tipe
+        komentar" tadi.
+      3. Tes sendiri: pastiin cuma bisa kepilih SATU. Kalau malah kepilih
+        semua, kalian udah tau harus ngecek atribut apa.
+
+      Hint: nggak usah bikin dari nol — contek aja pola fieldset "Tipe
+  komentar", ganti id-nya jadi beda-beda, tapi name-nya samain semua.
+  
+  -->
+
+    <!-- footer halaman: penutup (WAJIB di dalam <body>, jangan di luar) -->
+    <footer>
+      <p>&copy; 2026 Clinodex</p>
+    </footer>
+  </body>
+</html>

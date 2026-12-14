@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jadwal Kuliah</title>
+  </head>
+  <body>
+    <h1>Jadwal Kuliah</h1>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th rowspan="2">Hari</th>
+          <th colspan="3">Pagi</th>
+          <th colspan="2">Siang</th>
+        </tr>
+        <tr>
+          <th>07.00 - 08.40</th>
+          <th>08.40 - 10.20</th>
+          <th>10.20 - 12.00</th>
+          <th>13.00 - 14.40</th>
+          <th>14.40 - 16.20</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+            <!-- 2 Pemweb + 1 Aljabar + 2 kosong = 5 -->
+            <td>Senin</td>
+            <td colspan="2">Pemrograman Web</td>
+            <td>Aljabar Linear</td>
+            <td colspan="2">-</td>
+        </tr>
+        <tr>
+            <!-- 1 Kosong + 2 Basis Data + 2 Praktikum = 5 -->
+            <td>Selasa</td>
+            <td>-</td>
+            <td colspan="2">Basis Data</td>
+            <td colspan="2">Praktikum Basis Data</td>
+        </tr>
+         <tr>
+            <td>Rabu</td>
+            <td colspan="2">Pemrograman Web</td>
+            <td>-</td>
+            <td colspan="2">Jaringan Komputer</td>
+        </tr>
+         <tr>
+            <td>Kamis</td>
+            <td>-</td>
+            <td colspan="2">Aljabar Linear</td>
+            <td colspan="2">-</td>
+        </tr>
+         <tr>
+            <td>Jumat</td>
+            <td>-</td>
+            <td colspan="2">Jaringan Komputer</td>
+            <td colspan="2">-</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+
+  <!-- Challenge
+   Challenge buat lo: bikin tabel nilai semester. Kolom pertama 'Nama', terus ada header 'UTS' dan 'UAS' yang masing-masing punya sub-kolom 'Nilai' sama 'Grade' — itu colspan. Terus baris terakhir, kolom 'Rata-rata' nge-merge semua kolom nilai pakai colspan juga.
+  -->
+</html>

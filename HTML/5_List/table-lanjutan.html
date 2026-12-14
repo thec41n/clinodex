@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table Lanjutan</title>
+  </head>
+  <body>
+    <table border="1">
+      <tr>
+        <td colspan="3">Ini nge-merge 3 kolom</td>
+      </tr>
+      <tr>
+        <td>Kolom 1</td>
+        <td>Kolom 2</td>
+        <td>Kolom 3</td>
+      </tr>
+    </table>
+    <br />
+    <table border="1">
+      <tr>
+        <td rowspan="2">Ini merge 2 baris</td>
+        <td>Baris 1, Kolom 2</td>
+      </tr>
+      <tr>
+        <!-- td pertama udah diisi rowspan di atas, di skip -->
+        <td>Baris 2, Kolom 2</td>
+      </tr>
+    </table>
+    <br>
+    <table border="1">
+      <tr>
+        <th rowspan="2">Hari</th>
+        <th colspan="3">Pagi</th>
+        <th colspan="2">Siang</th>
+      </tr>
+      <tr>
+        <th>07.00 - 08.40</th>
+        <th>08.40 - 10.20</th>
+        <th>10.20 - 12.00</th>
+        <th>13.00 - 14.40</th>
+        <th>14.40 - 16.20</th>
+      </tr>
+    </table>
+  </body>
+  <!-- Baris normal: 5 td biasa -->
+
+  <!-- [ td ][ td ][ td ][ td ][ td ] = 1+1+1+1+1 = 5 ✓ -->
+
+  <!-- Pakai colspan="2": -->
+  <!-- [ td colspan=2 ][ td ][ td ][ td ] = 2+1+1+1 = 5 ✓ -->
+
+  <!-- Dua colspan="2": -->
+  <!-- [ td colspan=2 ][ td colspan=2 ][ td ] = 2+2+1 = 5 ✓ -->
+
+  <!-- Yang salah: -->
+  <!-- [ td colspan=2 ][ td ][ td ][ td ][ td ] = 2+1+1+1+1 = 6 ✗ → tabel geser! -->
+</html>

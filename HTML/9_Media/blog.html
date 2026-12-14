@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Clinodex</title>
+  </head>
+  <body>
+    <!-- header halaman: identitas blog (ini blog apa, punya siapa) -->
+    <header>
+      <h1>Blog Clinodex</h1>
+      <p>Belajar ngoding dari nol, tanpa drama.</p>
+      <!-- nav = navigasi utama halaman -->
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Artikel</a>
+        <a href="#">Tentang</a>
+        <a href="#">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- article = konten yang berdiri sendiri, utuh kemanapun dipindah -->
+      <article>
+        <header>
+          <h2>Cara Belajar Coding</h2>
+          <span>Edukasi</span>
+        </header>
+        <p>
+          Paham logikanya dan konsisten praktek tiap hari. Mulai dari project
+          kecil aja dulu.
+        </p>
+      </article>
+
+      <article>
+        <header>
+          <h2>Kenapa HTML Penting?</h2>
+          <span>Web Dev</span>
+        </header>
+        <p>HTML itu cuma tulang. Biar web nggak kaku.</p>
+      </article>
+
+      <article>
+        <header>
+          <h2>Video & Audio Favorit Buat Belajar Ngoding</h2>
+          <span>Rekomendasi</span>
+        </header>
+        <p>Selain baca artikel, belajar lewat video juga efektif</p>
+        <video width="480" height="270" controls>
+          <source src="media/video.mp4" type="video/mp4" />
+          Browser kalian tidak support pemutar video
+          <a href="media/video.mp4">Download Videonya Disini</a>
+        </video>
+
+        <!-- Audio = prinsip sama kyk video, tapi gk punya width dan height -->
+        <audio controls>
+          <source src="media/music.mp3" type="audio/mpeg" />
+          Browser kalian tidak support pemutar audio
+          <a href="media/video.mp4">Download Audionya Disini</a>
+        </audio>
+
+        <iframe
+          width="480"
+          height="270"
+          src="https://www.youtube.com/embed/cT7BRBVEyIk?si=zF126moVUYmDEs4s"
+          title="Video Rekomendasi Belajar Coding"
+          allowfullscreen
+        ></iframe>
+      </article>
+
+      <!-- 
+      Challenge buat kalian: lanjut dari file yang barusan kita bikin.
+
+      Sekarang giliran kalian embed video kalian sendiri — dan gw mau kalian
+      ngerasain error-nya dulu biar nempel.
+
+      1. Buka satu video YouTube apa aja yang kalian suka.
+      2. Copy link dari address bar di atas (yang formatnya youtube.com/watch?v=...),
+        pasang ke <iframe src="..."> baru. Save, refresh.
+        → Kalian bakal ketemu "refused to connect". Itu WAJAR, itu tujuannya.
+      3. Sekarang balik ke YouTube, klik Share → Embed, copy link yang /embed/-nya,
+        ganti src kalian pake itu. Save, refresh.
+        → Sekarang videonya jalan.
+
+      Bonus (jawab di komen): menurut kalian, kenapa YouTube sengaja ngeblokir
+      link "watch" biar nggak bisa ditempel, tapi malah nyediain link "embed"
+      khusus buat ditempel? Kira-kira apa untungnya buat YouTube?
+      -->
+
+      <section>
+        <h2>Tinggalkan Komentar</h2>
+
+        <form action="#" method="post">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <!-- Fieldset = ngelompokin input yang 1 tema jadi 1 grup -->
+          <!-- Legend = judul grupnya, screen reader -->
+          <fieldset>
+            <legend>Tipe Komentar</legend>
+            <input
+              type="radio"
+              id="tipe-tanya"
+              name="tipe"
+              value="pertanyaan"
+              required
+            />
+            <label for="tipe-tanya">Pertanyaan</label>
+
+            <input type="radio" id="tipe-saran" name="tipe" value="saran" />
+            <label for="tipe-saran">Saran</label>
+
+            <input type="radio" id="tipe-pujian" name="tipe" value="pujian" />
+            <label for="tipe-pujian">Pujian</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Topik yang ingin dibahas</legend>
+            <input type="checkbox" id="topik-html" name="topik" value="html" />
+            <label for="topik-html">HTML</label>
+
+            <input type="checkbox" id="topik-css" name="topik" value="css" />
+            <label for="topik-css">CSS</label>
+
+            <input
+              type="checkbox"
+              id="topik-js"
+              name="topik"
+              value="javascript"
+            />
+            <label for="topik-js">JavaScript</label>
+          </fieldset>
+
+          <!-- Select = dropdown -->
+          <label for="sumber">Tau blog ini dari mana?</label>
+          <select name="sumber" id="sumber" required>
+            <!-- Option= value kosong, placeholder -->
+            <option value="">Pilih Salah Satu</option>
+            <option value="youtube">YouTube</option>
+            <option value="tiktok">TikTok</option>
+            <option value="google">Google</option>
+            <option value="teman">Teman</option>
+          </select>
+
+          <label for="komentar">Komentar</label>
+          <textarea id="komentar" name="komentar" required></textarea>
+
+          <input type="checkbox" id="notif" name="notif" value="ya" />
+          <label for="notif">Kabarin lewat email</label>
+
+          <button type="submit">Kirim Komentar</button>
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <h3>Artikel Lainnya</h3>
+      <ul>
+        <li><a href="#">Belajar JavaScript</a></li>
+        <li><a href="#">CSS Pemula</a></li>
+        <li><a href="#">Setup VS Code</a></li>
+      </ul>
+
+      <h3>Tentang Penulis</h3>
+      <p>El, programmer yang lagi belajar bareng kalian</p>
+    </aside>
+
+    <!-- footer halaman: penutup (WAJIB di dalam <body>, jangan di luar) -->
+    <footer>
+      <p>&copy; 2026 Clinodex</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table HTML</title>
+  </head>
+  <body>
+    <!-- 
+    Table itu kayak spreadsheet HTML
+    Di HTML, setiap baris dibuat pakai tr
+    Di dalam baris, kita masukin cell
+    Kalau cell nya judul, pakai th
+    Kalau cell nya isi, pakai td
+
+    Struktur utama:
+    table = bungkus table
+    tr = table row
+    th = table header, judul kolom
+    td = table data, isi dari data
+    -->
+    <h3>Daftar Paket</h3>
+    <table border="1">
+      <tr>
+        <th>Paket</th>
+        <th>Harga</th>
+        <th>Durasi</th>
+      </tr>
+      <tr>
+        <td>Basic</td>
+        <td>Gratis</td>
+        <td>Selamanya</td>
+      </tr>
+      <tr>
+        <td>Pro</td>
+        <td>100rb</td>
+        <td>1 Bulan</td>
+      </tr>
+    </table>
+
+    <table>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+    <!-- 
+    Tag Tambahan:
+    - caption
+    - thead
+    - tbody
+    - scope
+    -->
+    <h3>Paket Belajar Clinodex</h3>
+    <table border="1">
+      <!-- Judul resmi tabel -->
+      <caption>
+        DAFTAR PAKET BELAJAR CLINODEX
+      </caption>
+
+      <!-- 
+      Area Kepala Tabel
+      -->
+      <thead>
+        <tr>
+          <!-- Menjelaskan arah header -->
+          <th scope="col">Paket</th>
+          <th scope="row">Harga</th>
+          <th scope="col">Durasi</th>
+        </tr>
+      </thead>
+
+      <!-- 
+      Body dari tabel/isi utama
+      -->
+      <tbody>
+        <tr>
+          <td>Basic</td>
+          <td>Gratis</td>
+          <td>Selamanya</td>
+        </tr>
+        <tr>
+          <td>Pro</td>
+          <td>100rb</td>
+          <td>1 Bulan</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- td langsung masuk ke table -->
+    <table>
+      <tr>
+        <td>Basic</td>
+        <td>Gratis</td>
+      </tr>
+
+      <!-- Semua Cell pakai td -->
+      <tr>
+        <th>Paket</th>
+        <th>Harga</th>
+        <th>Durasi</th>
+      </tr>
+    </table>
+  </body>
+</html>
+
+
+<!-- Challenge 
+Bikin file jadwal.html, jadwal harian kalian mulai dari bangun tidur - tidur lagi
+1. Kolom yang wajib ada:
+ - Jam
+ - Kegiatan
+ - Catatan
+
+Minimal isi:
+- 5 baris Kegiatan
+- 1 caption
+- thead
+- tbody
+- scope pada th
+-->
+
+<table>
+  <tr>
+    <td colspan="3">Ini nge-merge 3 kolom</td>
+  </tr>
+</table>
+<tr>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
